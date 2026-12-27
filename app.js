@@ -173,7 +173,7 @@ const CONFIG = {
   FINALE: {
     sign: "— Esaa",
     close: "Tutup & simpan lagi",
-    copy: "Salin pesan balasan untuk Esaa",
+    copy: "Salin pesan balasan untuk Esaa", 
   },
   REPLY: {
     presets: [
