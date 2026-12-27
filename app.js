@@ -33,11 +33,11 @@ const CONFIG = {
   // Tambah foto: taruh file di assets/photos/, lalu tambah satu baris di sini.
   // cropFocus = bagian foto yang diutamakan saat dipotong bingkai ("kiri-kanan% atas-bawah%"). tag & date boleh "".
   MEMORIES: [
-    { src: "fotbar-cosplay.webp", caption: "Yang paling standout.", date: "October 2026", tag: "Cute", cropFocus: "40% 20%" },
-    { src: "fotbar-cafe.webp",    caption: "Yang selalu nyempil di foto randomku.", date: "October 2026", tag: "Happy", cropFocus: "55% 20%" },
-    { src: "fotbar-bioskop.webp", caption: "Sederhana, tapi selalu bikin senyum.", date: "October 2026", tag: "Lovers", cropFocus: "55% 20%" },
+    { src: "fotbar-cosplay.jpg", caption: "Yang paling standout.", date: "October 2026", tag: "Cute", cropFocus: "40% 20%" },
+    { src: "fotbar-cafe.jpg",    caption: "Yang selalu nyempil di foto randomku.", date: "October 2026", tag: "Happy", cropFocus: "55% 20%" },
+    { src: "fotbar-bioskop.jpg", caption: "Sederhana, tapi selalu bikin senyum.", date: "October 2026", tag: "Lovers", cropFocus: "55% 20%" },
   ],
-  POSTCARD_PHOTO: { src: "fotbar-bioskop.webp", cropFocus: "44% 50%" }, // foto di depan kartu pos
+  POSTCARD_PHOTO: { src: "fotbar-bioskop.jpg", cropFocus: "44% 50%" }, // foto di depan kartu pos
   // Catatan di bawah foto, juga bisa dibuka dari tampilan foto besar. Tiap baris body = satu paragraf.
   PHOTO_CONFESSION: {
     body: [
@@ -83,7 +83,7 @@ const CONFIG = {
     title: "Kenapa selalu Reze?",
     body: [
       "Oh iya kak kamu tau ga? kenapa waifu ku itu reze?",
-      "karena rezze itu selalu bikin aku inget kamu, jadi tiap aku mention reze ntah repost or anything, aku ngeliat reze itu kamu,",
+      "karena reze itu selalu bikin aku inget kamu, jadi tiap aku mention reze ntah repost or anything, aku ngeliat reze itu kamu,",
       "i love you as much as i love reze, always be my reze ya 🌹🌹 and i will be your flower boy 😛🌹.",
     ],
   },
@@ -156,7 +156,7 @@ const CONFIG = {
     already: "Kupon ini sudah jadi milikmu. Tagih ke dede esaa kapan aja.",
   },
   COUPONS: [
-    { title: "Photobooth berdua", text: "Satu hari penuh bebas pilih karakter, foto sepuasnya, dan jadi yang paling seru bareng kamu." },
+    { title: "Photobooth berdua", text: "Satu hari penuh bebas pilih pose apa aja, foto sepuasnya, dan jadi yang paling seru bareng kamu." },
     { title: "Ke pantai berdua", text: "Mimpi sederhana yang belum kesampaian — jalan pelan, jajan, dan ketawa seharian." },
     { title: "Ke Aquarium Bareng", text: "Jalan di bawah kaca biru, pegangan tangan, tanpa buru-buru." },
     { title: "Selalu di Sisi Kamu", text: "Kapan pun kamu butuh, aku nggak ke mana-mana. Kamu selalu tahu aku di mana." },
