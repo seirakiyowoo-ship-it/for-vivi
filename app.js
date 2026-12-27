@@ -168,8 +168,6 @@ const CONFIG = {
     "Psst, jangan bilang Esaa kalau dia senyum-senyum pas bikin ini.",
   ],
 
-  },
-
   // Penutup: dua baris, tanpa kembang api.
   CLOSING_VOW: ["you're my future wife ❤️❤️", "Menua bersama, sampai maut memisahkan."],
   FINALE: {
