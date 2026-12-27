@@ -2,7 +2,7 @@
    CONFIG — semua teks & tombol on/off ada di sini. Edit bagian ini saja.
    ===================================================================== */
 const CONFIG = {
-  // Ubah ke true di hari ulang tahun Tiara: banner, balon, kue & "Tiup Lilin" muncul.
+  // Ubah ke true di hari ulang tahun Vivi: banner, balon, kue & "Tiup Lilin" muncul.
   IS_BIRTHDAY: false,
   // false = tanpa efek suara kertas / stempel / kamera (kotak musik tetap punya tombol sendiri).
   SOUND_EFFECTS: true,
@@ -33,9 +33,9 @@ const CONFIG = {
   // Tambah foto: taruh file di assets/photos/, lalu tambah satu baris di sini.
   // cropFocus = bagian foto yang diutamakan saat dipotong bingkai ("kiri-kanan% atas-bawah%"). tag & date boleh "".
   MEMORIES: [
-    { src: "fotbar-cosplay.webp", caption: "Yang paling standout.", date: "Desember 2026", tag: "cosplay", cropFocus: "40% 20%" },
-    { src: "fotbar-cafe.webp",    caption: "Yang selalu nyempil di foto randomku.", date: "Desember 2026", tag: "kafe", cropFocus: "55% 20%" },
-    { src: "fotbar-bioskop.webp", caption: "Sederhana, tapi selalu bikin senyum.", date: "Desember 2026", tag: "bioskop", cropFocus: "55% 20%" },
+    { src: "fotbar-cosplay.webp", caption: "Yang paling standout.", date: "October 2026", tag: "Cute", cropFocus: "40% 20%" },
+    { src: "fotbar-cafe.webp",    caption: "Yang selalu nyempil di foto randomku.", date: "October 2026", tag: "Happy", cropFocus: "55% 20%" },
+    { src: "fotbar-bioskop.webp", caption: "Sederhana, tapi selalu bikin senyum.", date: "October 2026", tag: "Lovers", cropFocus: "55% 20%" },
   ],
   POSTCARD_PHOTO: { src: "fotbar-bioskop.webp", cropFocus: "44% 50%" }, // foto di depan kartu pos
   // Catatan di bawah foto, juga bisa dibuka dari tampilan foto besar. Tiap baris body = satu paragraf.
@@ -63,16 +63,16 @@ const CONFIG = {
   },
 
   INTRO: {
-    to: "Untuk Tiara",
+    to: "Untuk Vivi",
     hint: "Ketuk segel untuk membuka surat",
-    peek: "Tiara,",
-    seal: "V · T",
-    postmark: "SPECIAL DELIVERY · FROM VANS ·",
+    peek: "Vivi,",
+    seal: "V · D",
+    postmark: "SPECIAL DELIVERY · FROM ESAA ·",
   },
 
   HERO: {
-    title: "For Tiara,",
-    subtitle: "sebuah ruang kecil yang aku simpan rapi buat kamu — dari Vans.",
+    title: "For Vivi,",
+    subtitle: "sebuah ruang kecil yang aku simpan rapi buat kamu — dari Esaa.",
     marginNote: "Dari yang sederhana, tapi paling tulus.",
     cue: "coba tangkap kelopak yang jatuh",
   },
@@ -82,8 +82,8 @@ const CONFIG = {
     eyebrow: "TENTANG ILUSTRASI INI",
     title: "Kenapa selalu Reze?",
     body: [
-      "Oh iya raaa kamu tau ga? setiap aku bilang reze itu aku lagi ngomongin kamu.",
-      "iya kamu udah jadi reze buat aku, jadi tiap aku mention reze ntah repost or anything, aku ngeliat reze itu kamu,",
+      "Oh iya kak kamu tau ga? kenapa waifu ku itu reze?",
+      "karena rezze itu selalu bikin aku inget kamu, jadi tiap aku mention reze ntah repost or anything, aku ngeliat reze itu kamu,",
       "i love you as much as i love reze, always be my reze ya 🌹🌹 and i will be your flower boy 😛🌹.",
     ],
   },
@@ -100,15 +100,15 @@ const CONFIG = {
   ],
 
   LETTER_DATE: "Desember 2026",
-  LETTER_GREETING: "Tiara,",
+  LETTER_GREETING: "Vivi,",
   LETTER_PARAGRAPHS: [
-    "aa..",
+    "Kak..",
     "aku janji untuk terakhir ini aku akan berubah sepenuhnya, aku akan buat kamu bahagia, ayo kita kabur dari sini dan hidup bahagia berdua selamanya, jadi aku mohon..mohoon bgt kamu balik lagi ya...",
-    "aku ga bisa hidup tanpa kamu, kamu adalah semua first time aku, aku mau memegang tangan mu lagi..., aku mau kita nge event lagi ya aku mau cosdate sama kamu, kita juga belum ke ragunan bareng, belum ke aquarium bareng...",
+    "aku ga bisa hidup tanpa kamu, kamu adalah semua first time aku, aku mau memegang tangan mu lagi..., aku mau kita pelukan berdua, kita juga belum photobooth, belum ke aquarium bareng...",
     "please kalau kamu butuh aku lagi aku selama nya di sisi kamu, aku ga akan kemana mana..kamu tau aku dimana, aku harap kamu juga berpikir begini.., please jangan tinggalin aku. I love you..",
   ],
   LETTER_CLOSING: "Selalu menunggumu,",
-  LETTER_SIGNATURE: "— Vans",
+  LETTER_SIGNATURE: "— Esaa",
   LETTER_SKIP: "Tampilkan semua",
 
   SCRAPBOOK: {
@@ -117,8 +117,8 @@ const CONFIG = {
   },
   POSTCARD_BACK: { // paling pas di bawah ±110 huruf
     note: "Kalau lagi capek, inget ya: ada satu orang yang selalu seneng lihat namamu muncul di layar.",
-    to: "To: Tiara",
-    from: "From: Vans",
+    to: "To: Vivi",
+    from: "From: Esaa",
     date: "Desember 2026",
   },
   // Catatan kecil tiap stiker (kunci = nama file di assets/).
@@ -149,37 +149,33 @@ const CONFIG = {
   ],
 
   COUPON_COPY: {
-    title: "Janji Kecil dari Vans",
+    title: "Janji Kecil dari Esaa",
     subtitle: "Empat kupon, tanpa tanggal kedaluwarsa. Ketuk buat menyimpannya.",
     stub: "ketuk, simpan",
-    stamp: "TERSIMPAN UNTUK TIARA",
-    already: "Kupon ini sudah jadi milikmu. Tagih ke Vans kapan aja.",
+    stamp: "TERSIMPAN UNTUK VIVI",
+    already: "Kupon ini sudah jadi milikmu. Tagih ke dede esaa kapan aja.",
   },
   COUPONS: [
-    { title: "Cosdate & Nge-event Lagi", text: "Satu hari penuh bebas pilih karakter, foto sepuasnya, dan jadi yang paling seru bareng kamu." },
-    { title: "Jalan ke Ragunan Bareng", text: "Mimpi sederhana yang belum kesampaian — jalan pelan, jajan, dan ketawa seharian." },
+    { title: "Photobooth berdua", text: "Satu hari penuh bebas pilih karakter, foto sepuasnya, dan jadi yang paling seru bareng kamu." },
+    { title: "Ke pantai berdua", text: "Mimpi sederhana yang belum kesampaian — jalan pelan, jajan, dan ketawa seharian." },
     { title: "Ke Aquarium Bareng", text: "Jalan di bawah kaca biru, pegangan tangan, tanpa buru-buru." },
     { title: "Selalu di Sisi Kamu", text: "Kapan pun kamu butuh, aku nggak ke mana-mana. Kamu selalu tahu aku di mana." },
   ],
   EASTER_EGG_NOTES: [
-    "Guk! Kata Pochita: Tiara harus bahagia hari ini.",
-    "Kamu nemu rahasia kecilnya. Hadiahnya: disayang Vans.",
-    "Pochita minta roti. Vans minta kabar kamu.",
-    "Psst, jangan bilang Vans kalau dia senyum-senyum pas bikin ini.",
+    "Guk! Kata Pochita: Vivi harus bahagia hari ini.",
+    "Kamu nemu rahasia kecilnya. Hadiahnya: disayang Esaa.",
+    "Pochita minta roti. Esaa minta kabar kamu.",
+    "Psst, jangan bilang Esaa kalau dia senyum-senyum pas bikin ini.",
   ],
 
-  BIRTHDAY: {
-    message: "Selamat ulang tahun, Tiara. Pejamkan mata sebentar, bikin satu permintaan.",
-    button: "Tiup Lilin",
-    done: "Semoga yang tadi kamu minta, pelan-pelan jadi nyata.",
   },
 
   // Penutup: dua baris, tanpa kembang api.
   CLOSING_VOW: ["you're my future wife ❤️❤️", "Menua bersama, sampai maut memisahkan."],
   FINALE: {
-    sign: "— Vans",
+    sign: "— Esaa",
     close: "Tutup & simpan lagi",
-    copy: "Salin pesan balasan untuk Vans",
+    copy: "Salin pesan balasan untuk Esaa",
   },
   REPLY: {
     presets: [
@@ -190,7 +186,7 @@ const CONFIG = {
     hint: "Ketuk salah satu untuk menyalin, atau tulis sendiri.",
     label: "Tulis pesan sendiri",
     button: "Salin",
-    copied: "Tersalin. Tinggal tempel di chat Vans.",
+    copied: "Tersalin. Tinggal tempel di chat Esaa.",
     failed: "Belum bisa menyalin otomatis. Tekan lama pesannya untuk menyalin.",
   },
 };
