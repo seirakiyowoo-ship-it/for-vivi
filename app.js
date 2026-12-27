@@ -33,11 +33,11 @@ const CONFIG = {
   // Tambah foto: taruh file di assets/photos/, lalu tambah satu baris di sini.
   // cropFocus = bagian foto yang diutamakan saat dipotong bingkai ("kiri-kanan% atas-bawah%"). tag & date boleh "".
   MEMORIES: [
-    { src: "fotbar-cosplay.jpeg", caption: "Yang paling standout.", date: "October 2026", tag: "Cute", cropFocus: "40% 20%" },
-    { src: "fotbar-cafe.jpeg",    caption: "Yang selalu nyempil di foto randomku.", date: "October 2026", tag: "Happy", cropFocus: "55% 20%" },
-    { src: "fotbar-bioskop.jpeg", caption: "Sederhana, tapi selalu bikin senyum.", date: "October 2026", tag: "Couple", cropFocus: "55% 20%" },
+    { src: "fotbar-cosplay.jpg", caption: "Yang paling standout.", date: "October 2026", tag: "Cute", cropFocus: "40% 20%" },
+    { src: "fotbar-cafe.jpg",    caption: "Yang selalu nyempil di foto randomku.", date: "October 2026", tag: "Happy", cropFocus: "55% 20%" },
+    { src: "fotbar-bioskop.jpg", caption: "Sederhana, tapi selalu bikin senyum.", date: "October 2026", tag: "Lovers", cropFocus: "55% 20%" },
   ],
-  POSTCARD_PHOTO: { src: "fotbar-bioskop.jpeg", cropFocus: "44% 50%" }, // foto di depan kartu pos
+  POSTCARD_PHOTO: { src: "fotbar-bioskop.jpg", cropFocus: "44% 50%" }, // foto di depan kartu pos
   // Catatan di bawah foto, juga bisa dibuka dari tampilan foto besar. Tiap baris body = satu paragraf.
   PHOTO_CONFESSION: {
     body: [
