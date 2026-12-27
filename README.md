@@ -47,7 +47,7 @@ Romanisasi dan terjemahan boleh kosong. LRC biasa dan isi file SRT juga terbaca.
 2. Tambah satu baris di `CONFIG.MEMORIES`:
 
 ```js
-{ src: "nama-file.webp", caption: "...", date: "Desember 2026", tag: "", cropFocus: "50% 40%" },
+{ src: "nama-file.webp", caption: "...", date: "October 2026", tag: "", cropFocus: "50% 40%" },
 ```
 
 Foto otomatis masuk ke "Potongan Kita", tampilan besar, dan kamera. Foto potret dapat bingkai tinggi sendiri. Foto depan kartu pos diatur di `POSTCARD_PHOTO`.
